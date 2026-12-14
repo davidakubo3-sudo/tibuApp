@@ -1,0 +1,27 @@
+.how-itwork-container {
+  width: 1248px;
+  height: 246px;
+  gap: 24px;
+  display: flex;
+  flex-direction: column;
+  /* font-family: system-ui; */
+  /* background-color: #1bf877; */
+}
+.how-itwork-title {
+  margin: 0;
+  padding: 0;
+  width: 180px;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: 0;
+  height: 32px;
+  color: #232323;
+  /* background-color: #d36666; */
+}
+.how-itwork-card-wrap {
+  width: 1248px;
+  height: 190px;
+  display: flex;
+  gap: 24px;
+}

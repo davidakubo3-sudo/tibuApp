@@ -1,0 +1,33 @@
+.trending-near-container {
+  width: 1248px;
+  height: 868px;
+  /* background: #c99999; */
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.trending-near-header {
+  width: 1248px;
+  height: 32px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  /* background: #bd1414; */
+  h1 {
+    padding: 0;
+    margin: 0;
+    font-size: 24px;
+    line-height: 32px;
+    font-weight: 600;
+    color: #232323;
+  }
+  span {
+    width: 67px;
+    height: 24px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    color: #15803d;
+  }
+}

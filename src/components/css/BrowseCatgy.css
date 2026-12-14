@@ -1,0 +1,40 @@
+.home-browse-container {
+  width: 1248px;
+  height: 244px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  /* background-color: rgb(199, 141, 66); */
+}
+.home-browse-header {
+  width: 1248px;
+  height: 32px;
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  h1 {
+    padding: 0;
+    margin: 0;
+    width: 200px;
+    height: 32px;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 32px;
+  }
+  span {
+    width: 56px;
+    height: 24px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    color: #15803d;
+    text-decoration: underline;
+  }
+}
+.browsecards-container {
+  width: 1248px;
+  height: 82px;
+  display: flex;
+  gap: 24px;
+  /* background-color: #15803d; */
+}

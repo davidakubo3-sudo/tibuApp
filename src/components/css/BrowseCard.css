@@ -1,0 +1,21 @@
+.browsecard-container {
+  width: 294px;
+  height: 82px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 12px;
+  padding: 16px;
+  gap: 12px;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+}
+.browsecard-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 999px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f0f0f0;
+}
